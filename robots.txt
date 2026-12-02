@@ -1,0 +1,7 @@
+# Crystallite Infotech
+User-agent: *
+Allow: /
+Disallow: /aboutcrystallite.html
+Disallow: /delete-account.html
+
+Sitemap: https://crystallite.in/sitemap.xml
